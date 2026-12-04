@@ -1,0 +1,91 @@
+/* Montserrat-subset uit de gedeelde map assets/v2/fonts/ (bevroren zodra gepubliceerd). */
+@font-face{font-family:'Montserrat SC';font-weight:400;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-400.woff2) format('woff2')}
+@font-face{font-family:'Montserrat SC';font-weight:500;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-500.woff2) format('woff2')}
+@font-face{font-family:'Montserrat SC';font-weight:600;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-600.woff2) format('woff2')}
+@font-face{font-family:'Montserrat SC';font-weight:700;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-700.woff2) format('woff2')}
+
+html,body{margin:0;background:#fff}
+.sc-graphic{
+  color-scheme:light;
+  --green:#2C5941;--green-light:#4FA36F;--ink:#000;--ink2:#3D3D3D;--muted:#6B6B6B;--line:#E5E5E5;
+  --water:#3D8FD6;--water-light:#CFE5F7;--rood:#C8402A;--goed:#2E8B4E;--focus:#F2AD30;
+  font-family:'Montserrat SC',var(--scientias-font);
+  color:var(--ink);-webkit-font-smoothing:antialiased;
+  max-width:760px;margin:0 auto;background:#fff;border:1px solid #000;text-align:left;line-height:normal
+}
+.sc-graphic *{box-sizing:border-box}
+.sc-head{background:#000;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+.sc-logo{color:#fff;font-weight:500;font-size:17px;letter-spacing:.34em;line-height:1;display:inline-flex;align-items:center;white-space:nowrap}
+.sc-logo svg{width:.74em;height:.72em;margin-right:.34em;display:inline-block}
+.sc-kicker{color:#fff;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border-left:3px solid var(--green);padding-left:8px}
+.sc-body{padding:22px 20px 16px}
+.sc-title{font-size:24px;line-height:1.2;font-weight:700;margin:0 0 8px;letter-spacing:-.01em}
+.sc-sub{font-size:14.5px;line-height:1.5;color:var(--ink2);margin:0 0 16px}
+
+/* bediening */
+.bediening{border-left:3px solid var(--green);padding:2px 0 2px 12px;margin:0 0 10px}
+.zinnen{border:0;margin:0 0 10px;padding:0;min-width:0}
+.zinnen legend{font-size:13px;font-weight:700;padding:0;margin:0 0 6px}
+.zinknoppen,.knoppen{display:flex;flex-wrap:wrap;gap:6px}
+.sc-graphic button{font:inherit;font-size:13px;font-weight:600;cursor:pointer;min-height:36px;
+  border:1.5px solid #000;background:#fff;color:#000;border-radius:999px;padding:6px 12px;line-height:1.2}
+.sc-graphic button:hover{background:#F2F2EF}
+.sc-graphic button[aria-pressed=true]{background:#000;color:#fff}
+.sc-graphic button.hoofdknop{background:var(--green);border-color:var(--green);color:#fff}
+.sc-graphic button.hoofdknop[aria-pressed=true]{background:var(--rood);border-color:var(--rood)}
+.sc-graphic button:focus-visible,.sc-graphic a:focus-visible,.sc-graphic summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.status{font-size:13.5px;line-height:1.5;margin:10px 0 0;min-height:3em;color:var(--ink2)}
+.status b{color:#000;font-size:15px}
+.status .goed{color:var(--goed);font-weight:700}
+.status .fout{color:var(--rood);font-weight:700}
+.bolletjes{display:inline-flex;gap:3px;vertical-align:-2px;margin-left:4px}
+.bolletjes i{width:12px;height:12px;border-radius:50%;border:1.5px solid #000;background:#fff;display:inline-block}
+.bolletjes i.ok{background:var(--green-light)}
+
+/* tekening */
+.podium{margin:6px -6px 0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+#netwerk{display:block;width:100%;height:auto;min-width:640px;user-select:none;-webkit-user-select:none;cursor:pointer}
+#netwerk text{font-family:'Montserrat SC',var(--scientias-font)}
+.straal,.kraanstraal{stroke:var(--water);fill:none;stroke-linecap:round;stroke-dasharray:6 7;animation:val .55s linear infinite}
+.kraanstraal{stroke-dasharray:8 6;animation-duration:.5s}
+@keyframes val{to{stroke-dashoffset:-13}}
+.stil .straal,.stil .kraanstraal{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.straal,.kraanstraal{animation:none;stroke-dasharray:none}}
+.kraantje .huis{fill:#fff}
+.kraantje.flits .huis{fill:#FFE08A}
+.kraantje:focus{outline:none}
+.kraantje:focus-visible .huis{stroke:var(--focus);stroke-width:5;fill:#FFF6D6}
+.kraan:focus{outline:none}
+.kraan:focus-visible .handvat{stroke:var(--focus);stroke-width:5}
+@media (hover:hover){.kraan:hover .handvat{fill:#FFF6D6}}
+.beker-woord{font-size:30px;font-weight:500}
+.wint .beker-woord{font-weight:700;font-size:36px}
+
+.hint{font-size:12.5px;line-height:1.5;color:var(--muted);margin:6px 0 10px}
+.touchhint{display:none}
+@media (max-width:660px),(hover:none) and (pointer:coarse){.touchhint{display:inline}}
+
+.legenda{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:12.5px;color:var(--ink2);margin:0 0 14px}
+.legenda svg{width:auto;height:26px;display:inline-block;vertical-align:middle}
+
+.kaartjes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;margin:0 0 6px}
+.kaartje{border-left:3px solid var(--green);padding:2px 0 2px 10px}
+.kaartje h2{font-size:14.5px;margin:0 0 3px;font-weight:700}
+.kaartje p{font-size:13px;line-height:1.5;color:var(--ink2);margin:0}
+
+.sc-foot{border-top:1px solid var(--line);margin:12px 20px 0;padding:10px 0 14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);font-weight:500;line-height:1.45}
+.sc-foot b{color:var(--ink);font-weight:600}
+.sc-foot a{color:var(--green)}
+details.sc-data{margin-top:12px;font-size:12.5px}
+details.sc-data summary{cursor:pointer;color:var(--green);font-weight:600}
+details.sc-data table{border-collapse:collapse;margin-top:10px;width:100%;font-size:12.5px}
+details.sc-data caption{text-align:left;font-weight:600;padding:4px 0}
+details.sc-data th,details.sc-data td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line)}
+details.sc-data td.n{text-align:right;font-variant-numeric:tabular-nums}
+details.sc-data th{font-weight:600;color:var(--ink2)}
+
+@media (max-width:520px){
+  .sc-body{padding:18px 14px 12px}
+  .sc-foot{margin:12px 14px 0}
+  .sc-title{font-size:21px}
+}
