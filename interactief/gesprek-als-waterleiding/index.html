@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Interactief: volg token voor token wat er in een taalmodel gebeurt tijdens een echt gesprek, als water door kranen, trechters en buizen.">
+<title>Een gesprek als waterleiding | Scientias</title>
+<link rel="stylesheet" href="../../assets/v1/basis.css">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="visualisatie.js" defer></script>
+<script src="../../assets/v1/embed-child.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#bediening">Naar de bediening</a>
+<figure class="sc-graphic">
+  <div class="sc-head"><span class="sc-logo" aria-label="Scientias">SCIENTI<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M.9 10 5 .4 9.1 10" fill="none" stroke="#fff" stroke-width="1.15" stroke-linejoin="miter"/></svg>S</span><span class="sc-kicker">Interactief</span></div>
+  <div class="sc-body">
+    <h1 class="sc-title">Een gesprek als waterleiding</h1>
+    <p class="sc-sub">Een redacteur gaf Claude een schets en vroeg om een tekening. Volg token voor token
+      wat er daarna gebeurde, als water door kranen, trechters en buizen. <b>Tik op een onderdeel</b> voor uitleg.</p>
+
+    <nav class="rondes" aria-label="Rondes in het gesprek">
+      <ol id="rondes"></ol>
+    </nav>
+    <div class="ronde-kop">
+      <p class="ronde-titel" id="ronde-titel"></p>
+      <p class="ronde-sub" id="ronde-sub"></p>
+    </div>
+
+    <div class="werkvlak">
+      <div class="podium" id="podium">
+        <svg id="netwerk" viewBox="0 0 400 720" role="group"
+          aria-label="Taalmodel als waterleiding: de laatste vijf tokens, de lagen en de bekers met kandidaten voor het volgende token"></svg>
+        <div class="uitleg" id="uitleg" hidden>
+          <button type="button" class="sluit" id="sluit" aria-label="Uitleg sluiten">×</button>
+          <p class="uitleg-titel" id="uitleg-titel"></p>
+          <p class="uitleg-zeker" id="uitleg-zeker"></p>
+          <p class="uitleg-tekst" id="uitleg-tekst"></p>
+        </div>
+      </div>
+
+      <div class="paneel">
+        <div class="bediening" id="bediening">
+          <button type="button" class="hoofdknop" id="volgende">▶ Volgende token</button>
+          <div class="knoppen">
+            <button type="button" id="rest">⏭ Rest van de ronde</button>
+            <button type="button" id="opnieuw">↺ Opnieuw</button>
+            <button type="button" id="pauze" aria-pressed="false">Pauzeer beweging</button>
+          </div>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </div>
+        <div class="legenda">
+          <p class="legenda-kop">Hoe zeker is dit?</p>
+          <ul>
+            <li><span class="teken z" aria-hidden="true"></span> zeker: staat letterlijk in het gesprek</li>
+            <li><span class="teken b" aria-hidden="true"></span> algemeen bekend over taalmodellen</li>
+            <li><span class="teken o" aria-hidden="true">?</span> geschat of onbekend</li>
+            <li><span class="teken i" aria-hidden="true">i</span> interpretatie: woorden als ‘wil’ of ‘ziet’</li>
+          </ul>
+          <button type="button" class="tekstknop" id="zelfkennis">Hoe weet Claude dit over zichzelf?</button>
+        </div>
+      </div>
+    </div>
+
+    <details class="sc-data">
+      <summary>Bekijk het hele gesprek tot nu toe als tekst</summary>
+      <p class="transcript" id="transcript"></p>
+    </details>
+
+    <noscript><p>JavaScript is nodig om het gesprek stap voor stap te volgen. Kort samengevat: het taalmodel
+      antwoordde eerst niet met woorden maar met een opdracht om een map te bekijken. Pas na een paar rondes
+      met opdrachten, uitkomsten en twee plaatjes schreef het zijn eerste zin.</p></noscript>
+  </div>
+  <div class="sc-foot"><span><b>Let op:</b> een reconstructie. De rondes en tokens komen uit het echte gesprek;
+    hoe het binnen in het model ging, is een vereenvoudigde illustratie. <a href="METHODE.md">Methode en beperkingen</a></span>
+    <span>Idee: Scientias · tekening: Claude</span></div>
+</figure>
+</body>
+</html>
