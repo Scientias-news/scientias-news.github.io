@@ -1,0 +1,134 @@
+/* Montserrat-subset uit de gedeelde map assets/v2/fonts/ (bevroren zodra gepubliceerd). */
+@font-face{font-family:'Montserrat SC';font-weight:400;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-400.woff2) format('woff2')}
+@font-face{font-family:'Montserrat SC';font-weight:500;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-500.woff2) format('woff2')}
+@font-face{font-family:'Montserrat SC';font-weight:600;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-600.woff2) format('woff2')}
+@font-face{font-family:'Montserrat SC';font-weight:700;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-700.woff2) format('woff2')}
+
+html,body{margin:0;background:#fff}
+.sc-graphic{
+  color-scheme:light;
+  --green:#2C5941;--green-light:#4FA36F;--ink:#000;--ink2:#3D3D3D;--muted:#6B6B6B;--line:#E5E5E5;
+  --water:#3D8FD6;--paars:#8A4FC7;--zeker:#2E8B4E;--bekend:#2F6FB5;--onbekend:#D98A1C;--interp:#6B4FA0;
+  --cc:#FAF4E8;--focus:#F2AD30;
+  font-family:'Montserrat SC',var(--scientias-font);
+  color:var(--ink);-webkit-font-smoothing:antialiased;
+  max-width:760px;margin:0 auto;background:#fff;border:1px solid #000;text-align:left;line-height:normal
+}
+.sc-graphic *{box-sizing:border-box}
+.sc-head{background:#000;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+.sc-logo{color:#fff;font-weight:500;font-size:17px;letter-spacing:.34em;line-height:1;display:inline-flex;align-items:center;white-space:nowrap}
+.sc-logo svg{width:.74em;height:.72em;margin-right:.34em;display:inline-block}
+.sc-kicker{color:#fff;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border-left:3px solid var(--green);padding-left:8px}
+.sc-body{padding:18px 14px 12px}
+.sc-title{font-size:22px;line-height:1.2;font-weight:700;margin:0 0 8px;letter-spacing:-.01em}
+.sc-sub{font-size:14px;line-height:1.5;color:var(--ink2);margin:0 0 14px}
+
+/* rondebalk */
+.rondes ol{list-style:none;margin:0 -14px 10px;padding:2px 14px 6px;display:flex;gap:6px;overflow-x:auto;position:relative;scrollbar-width:thin}
+.rondeknop{font:inherit;font-size:13px;font-weight:700;min-width:44px;min-height:44px;border-radius:10px;border:1.5px solid #000;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;padding:3px 6px;color:#000}
+.rondeknop span{font-size:10px;font-weight:500;color:var(--muted)}
+.rondeknop.M{background:#F1F7FD}
+.rondeknop.C{background:var(--cc)}
+.rondeknop.gedaan{opacity:.55}
+.rondeknop[aria-current=step]{background:#000;color:#fff;opacity:1}
+.rondeknop[aria-current=step] span{color:#ddd}
+
+.ronde-kop{border-left:3px solid var(--green);padding:1px 0 1px 10px;margin:0 0 8px;min-height:3.4em}
+.ronde-titel{font-size:15px;font-weight:700;line-height:1.35;margin:0}
+.ronde-sub{font-size:13px;line-height:1.45;color:var(--ink2);margin:2px 0 0}
+.wie{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:2px 6px;margin-right:4px;vertical-align:2px;border:1px solid #000}
+.wie.M{background:#F1F7FD}
+.wie.C{background:var(--cc)}
+
+/* zekerheidstekens */
+.teken{display:inline-block;width:15px;height:15px;border-radius:50%;vertical-align:-2px;margin-left:3px;
+  font-size:11px;font-weight:700;line-height:15px;text-align:center;color:#fff}
+.teken.z{background:var(--zeker)}
+.teken.b{background:var(--bekend);border-radius:2px;transform:rotate(45deg) scale(.82)}
+.teken.o{background:var(--onbekend)}
+.teken.i{background:#fff;border:2px solid var(--interp);color:var(--interp);font-family:Georgia,serif;font-style:italic;line-height:11px}
+
+/* tekening */
+.werkvlak{display:block}
+.podium{position:relative;margin:0 -6px}
+#netwerk{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+#netwerk text{font-family:'Montserrat SC',var(--scientias-font)}
+.straal{stroke:var(--water);fill:none;stroke-linecap:round;stroke-dasharray:4 4;animation:val .5s linear infinite}
+@keyframes val{to{stroke-dashoffset:-8}}
+.stil .straal,.stil .tandwiel{animation-play-state:paused!important}
+.model{transition:opacity .4s}
+.model-rust .model{opacity:.25}
+.hendel{transition:transform .5s ease;transform-box:view-box}
+.bekerwater{transition:transform .55s ease;transform:scaleY(0);transform-box:view-box}
+.bekerwoord.wint{font-weight:800;font-size:15px}
+.band.flits{animation:flits .45s ease-out both}
+@keyframes flits{0%{fill-opacity:.07}40%{fill-opacity:.32}100%{fill-opacity:.07}}
+.chip text{fill:#000}
+.chip.gereedschap rect{fill:#1d1d1f}
+.chip.gereedschap text{fill:#fff}
+.chip.denk rect{fill:#f4f1fa;stroke-dasharray:4 3}
+.chip.denk text{fill:var(--interp);font-style:italic}
+.chip.einde rect{fill:#f1f0eb}
+.chip.einde text{fill:#555}
+.chip.eerder rect{fill:#e6e4dd;stroke:#9a9a9a;stroke-dasharray:4 3}
+.chip.eerder text{fill:#555;font-weight:500}
+.schuif .chip{animation:schuif .35s ease-out}
+@keyframes schuif{from{transform:translateX(64px);opacity:.4}to{transform:none;opacity:1}}
+.tandwiel{transform-box:view-box}
+.tandwiel.draait{animation:draai .9s linear infinite}
+@keyframes draai{to{transform:rotate(360deg)}}
+.labels text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.raak{cursor:pointer;outline:none}
+.raak:focus-visible{stroke:var(--focus);stroke-width:3}
+@media (prefers-reduced-motion:reduce){
+  .straal,.tandwiel.draait{animation:none;stroke-dasharray:none}
+  .hendel,.bekerwater,.model{transition:none}
+}
+
+/* uitlegkaart */
+.uitleg{position:absolute;left:8px;right:8px;z-index:3;background:#fff;border:2px solid #000;border-radius:12px;
+  padding:12px 40px 12px 14px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.uitleg[hidden]{display:none}
+.uitleg-titel{font-size:15px;font-weight:700;margin:0 0 6px}
+.uitleg-zeker{font-size:12px;line-height:1.6;color:var(--ink2);margin:0 0 8px}
+.uitleg-tekst{font-size:13.5px;line-height:1.5;margin:0;color:#222}
+.sluit{position:absolute;top:6px;right:6px;width:36px;height:36px;border-radius:50%;border:1.5px solid #000;background:#fff;
+  font:inherit;font-size:20px;line-height:1;cursor:pointer}
+
+/* bediening */
+.bediening{margin:10px 0 12px}
+.sc-graphic button{font-family:inherit}
+.hoofdknop{display:block;width:100%;min-height:52px;font-size:17px;font-weight:700;border-radius:14px;border:0;
+  background:var(--green);color:#fff;cursor:pointer;margin:0 0 8px}
+.hoofdknop:disabled{background:#9DB5A8;cursor:default}
+.knoppen{display:flex;flex-wrap:wrap;gap:6px}
+.knoppen button,.tekstknop{font-size:13px;font-weight:600;min-height:40px;border:1.5px solid #000;background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;color:#000}
+.knoppen button:disabled{opacity:.4;cursor:default}
+.knoppen button[aria-pressed=true]{background:#000;color:#fff}
+.sc-graphic button:focus-visible,.sc-graphic a:focus-visible,.sc-graphic summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.status{font-size:13px;line-height:1.45;color:var(--ink2);margin:10px 0 0;min-height:2.9em}
+
+.legenda{border-left:3px solid var(--green);padding:2px 0 2px 10px;margin:0 0 10px}
+.legenda-kop{font-size:13px;font-weight:700;margin:0 0 4px}
+.legenda ul{list-style:none;margin:0 0 8px;padding:0;font-size:12.5px;line-height:1.7;color:var(--ink2)}
+.legenda .teken{margin:0 6px 0 0}
+.tekstknop{background:#fff}
+
+.sc-foot{border-top:1px solid var(--line);margin:12px 14px 0;padding:10px 0 14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);font-weight:500;line-height:1.45}
+.sc-foot b{color:var(--ink);font-weight:600}
+.sc-foot a{color:var(--green)}
+details.sc-data{margin-top:8px;font-size:12.5px}
+details.sc-data summary{cursor:pointer;color:var(--green);font-weight:600;min-height:32px}
+.transcript{font-family:'DejaVu Sans Mono',Menlo,monospace;font-size:11.5px;line-height:1.6;word-break:break-word;color:#333;background:#f7f6f2;padding:10px;border-radius:8px}
+
+/* breder scherm: tekening links, bediening rechts */
+@media (min-width:640px){
+  .sc-body{padding:22px 20px 16px}
+  .sc-title{font-size:24px}
+  .rondes ol{margin:0 0 10px;padding:2px 0 6px}
+  .werkvlak{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:20px;align-items:start}
+  .podium{margin:0}
+  .bediening{margin-top:0}
+  .sc-foot{margin:12px 20px 0}
+}
