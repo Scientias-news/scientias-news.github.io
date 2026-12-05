@@ -11,10 +11,10 @@
   const N = 6;                                   // kolom 0 = alles wat eerder kwam, 1-5 = laatste vijf tokens
   const CX = Array.from({ length: N }, (_, k) => 38 + 64 * k);
   const LUS_X = 392;
-  const L1 = { a: [128, 218], v: [222, 288] };   // laag 1: aandacht, verwerking
-  const MID = [294, 330];
-  const L2 = { a: [336, 426], v: [430, 496] };   // laatste laag
-  const BEKER_X = [46, 120, 194, 268], BEKER_Y = 590, BW = 58, BH = 60;
+  const L1 = { a: [124, 192], v: [195, 259] };   // laag 1: aandacht, verwerking
+  const MID = [263, 287];
+  const L2 = { a: [291, 359], v: [362, 426] };   // laatste laag
+  const BEKER_X = [46, 120, 194, 268], BEKER_Y = 494, BW = 58, BH = 50;
   const BEELDEN = { 'schets.png': [419, 600], 'tekening.png': [640, 448] };
   // vakjes (52 × 24 px) waar echt iets getekend staat, voor de tokenchips
   const TEGELS = {"schets.png": [[91, 36], [299, 36], [286, 180], [364, 216], [91, 288], [26, 360], [182, 360]], "tekening.png": [[156, 216], [221, 216], [286, 216], [351, 216], [416, 216], [273, 324], [195, 336]]};
@@ -75,7 +75,7 @@
   }
 
   // ------------------------------------------------------------ vaste tekening
-  el('rect', { width: 400, height: 720, fill: '#fff' });
+  el('rect', { width: 400, height: 600, fill: '#fff' });
   const gBanden = el('g'), gBuis = el('g', { class: 'model' }), gKraan = el('g', { class: 'model' }),
     gChips = el('g'), gUit = el('g', { class: 'model' }), gLus = el('g'), gLabels = el('g', { class: 'labels model' }),
     gCC = el('g', { class: 'cc', display: 'none' }), gHit = el('g');
@@ -93,7 +93,7 @@
     band(L2.v[0], L2.v[1], WATER, 'verwerking'),
   ];
   el('rect', { x: 2, y: MID[0], width: 384, height: MID[1] - MID[0], rx: 8, fill: '#f1f0eb' }, gBanden);
-  const midT = el('text', { x: 194, y: MID[0] + 23, 'font-size': 13, 'font-weight': 700, fill: '#555', 'text-anchor': 'middle' }, gLabels);
+  const midT = el('text', { x: 194, y: MID[0] + 17, 'font-size': 12, 'font-weight': 700, fill: '#555', 'text-anchor': 'middle' }, gLabels);
   midT.textContent = '⋮  nog tientallen lagen  ⋮';
 
   // hoofdwaterleiding met invoerkranen
@@ -109,7 +109,7 @@
   });
   // hoofdleidingen per token
   CX.forEach((x, k) => {
-    const eind = k === N - 1 ? 556 : 540;
+    const eind = k === N - 1 ? 436 : 428;
     buis(`M${x},120 L${x},${eind}`, k === 0 ? 14 : 11, k === 0 ? 9 : 6.5, gBuis, k === 0 ? '#e6e4dd' : LICHT);
     if (k < N - 1) el('path', { d: `M${x - 6},${eind} L${x + 6},${eind}`, stroke: INK, 'stroke-width': 2.5 }, gBuis);
   });
@@ -118,8 +118,8 @@
   const aandacht = [];
   function aandachtBuis(laag, bron, doel, rij) {
     const [y0, y1] = laag.a;
-    const ys = y0 + 22 + rij * 22, xs = CX[bron] + 6, xd = CX[doel] - 6;
-    const d = `M${f(xs)},${f(ys)} L${f(xs + 12)},${f(ys)} C${f(xd - 10)},${f(ys)} ${f(xd - 4)},${f(y1 - 34)} ${f(xd)},${f(y1 - 22)}`;
+    const ys = y0 + 16 + rij * 16, xs = CX[bron] + 6, xd = CX[doel] - 6;
+    const d = `M${f(xs)},${f(ys)} L${f(xs + 12)},${f(ys)} C${f(xd - 10)},${f(ys)} ${f(xd - 4)},${f(y1 - 24)} ${f(xd)},${f(y1 - 12)}`;
     buis(d, 4.5, 2, gKraan);
     const h = kraantje(gKraan, xs + 12, ys, 0.62, PAARS);
     aandacht.push({ h, laag, bron, doel });
@@ -143,11 +143,11 @@
   });
 
   // uitvoer: trechter, verdeelleiding en vier bekers
-  trechter(gUit, CX[N - 1], 512, 40, 24, 10, 0.75);
-  buis(`M${CX[N - 1]},548 L${CX[N - 1]},566 L${BEKER_X[0]},566`, 7, 3.6, gUit);
+  trechter(gUit, CX[N - 1], 434, 36, 20, 8, 0.75);
+  buis(`M${CX[N - 1]},462 L${CX[N - 1]},470 L${BEKER_X[0]},470`, 7, 3.6, gUit);
   const bekers = BEKER_X.map((x) => {
-    buis(`M${x},566 L${x},578`, 5, 2.4, gUit);
-    const straal = el('path', { class: 'straal', d: golf(x, 580, BEKER_Y + 2), 'stroke-width': 2 }, gUit);
+    buis(`M${x},470 L${x},480`, 5, 2.4, gUit);
+    const straal = el('path', { class: 'straal', d: golf(x, 482, BEKER_Y + 2), 'stroke-width': 2 }, gUit);
     const water = el('rect', { class: 'bekerwater', x: x - BW / 2 + 3, y: BEKER_Y + 3, width: BW - 6, height: BH - 6, fill: WATER, 'fill-opacity': 0.75 }, gUit);
     water.style.transformOrigin = `${x}px ${BEKER_Y + BH - 3}px`;
     el('path', { d: ruw([[x - BW / 2, BEKER_Y], [x - BW / 2 + 3, BEKER_Y + BH], [x + BW / 2 - 3, BEKER_Y + BH], [x + BW / 2, BEKER_Y]]),
@@ -157,7 +157,7 @@
     return { x, straal, water, woord, pct };
   });
   ['4 van de', '± 100.000', 'bekers'].forEach((t, k) => {
-    const e = el('text', { x: 304, y: 604 + k * 13, 'font-size': 10.5, fill: '#666' }, gUit); e.textContent = t;
+    const e = el('text', { x: 304, y: 508 + k * 13, 'font-size': 10.5, fill: '#666' }, gUit); e.textContent = t;
   });
 
   // terugkoppellus
@@ -167,7 +167,7 @@
   el('path', { d: 'M0,0 L10,5 L0,10', fill: 'none', stroke: '#2e8b4e', 'stroke-width': 2 }, mk);
   const druppel = el('circle', { cx: 0, cy: 0, r: 6, fill: '#2e8b4e', visibility: 'hidden' }, gLus);
   const beweging = el('animateMotion', { dur: '0.75s', begin: 'indefinite', fill: 'freeze', path: '' }, druppel);
-  const zetLus = (x) => lus.setAttribute('d', `M${x},${BEKER_Y + BH + 38} L${x},700 L${LUS_X},700 L${LUS_X},23 L${CX[N - 1] + 32},23`);
+  const zetLus = (x) => lus.setAttribute('d', `M${x},${BEKER_Y + BH + 38} L${x},592 L${LUS_X},592 L${LUS_X},23 L${CX[N - 1] + 32},23`);
   zetLus(BEKER_X[0]);
 
   // tokenchips
@@ -181,16 +181,16 @@
   });
 
   // Claude Code-kaart (buiten het model)
-  el('rect', { x: 14, y: 130, width: 372, height: 360, rx: 14, fill: '#faf4e8', stroke: INK, 'stroke-width': 2 }, gCC);
+  el('rect', { x: 14, y: 124, width: 372, height: 300, rx: 14, fill: '#faf4e8', stroke: INK, 'stroke-width': 2 }, gCC);
   const tand = el('g', { class: 'tandwiel' }, gCC);
-  tand.style.transformOrigin = '58px 178px';
-  const pts = []; for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8, rr = k % 2 ? 16 : 22; pts.push(f(58 + rr * Math.cos(a)) + ',' + f(178 + rr * Math.sin(a))); }
+  tand.style.transformOrigin = '58px 166px';
+  const pts = []; for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8, rr = k % 2 ? 16 : 22; pts.push(f(58 + rr * Math.cos(a)) + ',' + f(166 + rr * Math.sin(a))); }
   el('polygon', { points: pts.join(' '), fill: '#fff', stroke: INK, 'stroke-width': 2 }, tand);
-  el('circle', { cx: 58, cy: 178, r: 5, fill: INK }, tand);
-  const ccKop = el('text', { x: 92, y: 172, 'font-size': 16, 'font-weight': 700 }, gCC); ccKop.textContent = 'Claude Code';
-  const ccSub = el('text', { x: 92, y: 192, 'font-size': 12, fill: '#555' }, gCC); ccSub.textContent = 'het programma rond het model';
-  const ccRegels = [0, 1, 2].map((k) => el('text', { x: 34, y: 232 + k * 19, 'font-size': 13, fill: '#333' }, gCC));
-  const ccBeeld = el('image', { x: 100, y: 292, width: 200, height: 180, preserveAspectRatio: 'xMidYMid meet', visibility: 'hidden' }, gCC);
+  el('circle', { cx: 58, cy: 166, r: 5, fill: INK }, tand);
+  const ccKop = el('text', { x: 92, y: 162, 'font-size': 16, 'font-weight': 700 }, gCC); ccKop.textContent = 'Claude Code';
+  const ccSub = el('text', { x: 92, y: 180, 'font-size': 12, fill: '#555' }, gCC); ccSub.textContent = 'het programma rond het model';
+  const ccRegels = [0, 1, 2].map((k) => el('text', { x: 34, y: 214 + k * 18, 'font-size': 13, fill: '#333' }, gCC));
+  const ccBeeld = el('image', { x: 100, y: 270, width: 200, height: 145, preserveAspectRatio: 'xMidYMid meet', visibility: 'hidden' }, gCC);
   const ccRaster = el('g', { visibility: 'hidden' }, gCC);
 
   // ------------------------------------------------------------ uitleg bij tikken
@@ -216,7 +216,7 @@
     const r = el('rect', { x, y, width: w, height: h, fill: 'transparent', class: 'raak', tabindex: 0, role: 'button',
       'aria-label': 'Uitleg: ' + G.UITLEG[sleutel].titel }, gHit);
     r.dataset.sleutel = sleutel;
-    const open = () => toonUitleg(r.dataset.sleutel, (y + h) / 720);
+    const open = () => toonUitleg(r.dataset.sleutel, (y + h) / 600);
     r.addEventListener('click', open);
     r.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
     return r;
@@ -229,9 +229,9 @@
   raak(4, MID[0], 384, MID[1] - MID[0], 'lagen');
   raak(4, L2.a[0], 384, L2.a[1] - L2.a[0], 'aandacht');
   raak(4, L2.v[0], 384, L2.v[1] - L2.v[0], 'verwerking');
-  raak(4, 500, 384, 190, 'bekers');
-  raak(LUS_X - 8, 30, 16, 660, 'lus');
-  const raakCC = raak(14, 130, 372, 360, 'claudecode');
+  raak(4, 430, 384, 166, 'bekers');
+  raak(LUS_X - 8, 30, 16, 560, 'lus');
+  const raakCC = raak(14, 124, 372, 300, 'claudecode');
   raakCC.style.display = 'none';
 
   // ------------------------------------------------------------ toestand
@@ -382,7 +382,7 @@
   function tekenRaster(beeld) {
     while (ccRaster.firstChild) ccRaster.firstChild.remove();
     const [bw, bh] = BEELDEN[beeld];
-    const s = Math.min(200 / bw, 180 / bh), w = bw * s, h = bh * s, x0 = 100 + (200 - w) / 2, y0 = 292 + (180 - h) / 2;
+    const s = Math.min(200 / bw, 145 / bh), w = bw * s, h = bh * s, x0 = 100 + (200 - w) / 2, y0 = 270 + (145 - h) / 2;
     el('rect', { x: x0, y: y0, width: w, height: h, fill: 'none', stroke: INK, 'stroke-width': 1.5 }, ccRaster);
     const cel = 10;
     for (let x = x0 + cel; x < x0 + w; x += cel) el('line', { x1: x, y1: y0, x2: x, y2: y0 + h, stroke: PAARS, 'stroke-width': 0.6, 'stroke-opacity': 0.6 }, ccRaster);
