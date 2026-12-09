@@ -20,7 +20,7 @@
   const tekst = node => {
     if (node.classList.contains('nieuw')) {
       const h = data.nieuw[Number(node.dataset.n)];
-      return { kop: `Nieuw: ${h.naam}`, rest: 'Door de studie voorgesteld als hotspot. Ligging bij benadering.' };
+      return { kop: `Nieuw: ${h.naam}`, rest: `Door de studie voorgesteld als hotspot. Ligging bij benadering.${h.noot ? ' ' + h.noot : ''}` };
     }
     const h = data.oud[Number(node.dataset.i)];
     return { kop: h.naam, rest: `Erkende hotspot.${h.noot ? ' ' + h.noot : ''}` };
