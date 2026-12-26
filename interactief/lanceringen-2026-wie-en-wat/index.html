@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Raketlanceringen in 2026 per land, per raket en per soort lading, in aantal lanceringen en satellieten.">
+<title>Wie lanceerde wat in 2026? | Scientias</title>
+<link rel="stylesheet" href="../../assets/v1/basis.css">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="visualisatie.js" defer></script>
+<script src="../../assets/v1/embed-child.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#wieenwat">Naar de grafiek</a>
+<figure class="sc-graphic" id="wieenwat"><div class="sc-head"><span class="sc-logo" aria-label="Scientias">SCIENTI<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M.9 10 5 .4 9.1 10" fill="none" stroke="#fff" stroke-width="1.15" stroke-linejoin="miter"/></svg>S</span><span class="sc-kicker">Grafiek</span></div>
+<div class="sc-body">
+<h1 class="sc-title">Vier op de tien raketten brachten internetsatellieten omhoog</h1>
+<p class="sc-sub">De lanceringen van 2026, verdeeld naar lading, land en raket. Schakel naar satellieten om te zien hoeveel er per soort in de ruimte kwamen.</p>
+<div class="bediening">
+<div class="groep" role="group" aria-label="Verdeling"><button type="button" class="knop" data-deel="lading" aria-pressed="true">Lading</button><button type="button" class="knop" data-deel="wie" aria-pressed="false">Land</button><button type="button" class="knop" data-deel="raket" aria-pressed="false">Raket</button></div>
+<div class="groep" role="group" aria-label="Wat tellen we?"><button type="button" class="knop" data-maat="lanceringen" aria-pressed="true">Lanceringen</button><button type="button" class="knop" data-maat="satellieten" aria-pressed="false">Satellieten</button></div>
+</div>
+<p class="uitkomst" id="uitkomst" role="status" aria-live="polite"></p>
+<div class="sc-chart" id="balken"><noscript>De grafiek vereist JavaScript.</noscript></div>
+<p class="hint" id="hint"></p>
+<div class="sc-notes"><p>Elke lancering staat bij één soort lading, ook als er verschillende satellieten meegingen. De indeling volgt de database van The Space Devs. Bij satellieten tellen ook capsules en vrachtschepen mee, maar geen geplande of mislukte lanceringen. Dat aantal is voorlopig.</p></div>
+<div class="sc-foot"><span><b>Bron:</b> The Space Devs, Launch Library 2; GCAT (Jonathan McDowell). Stand: <span data-tel="standlang">26 december 2026</span>, met <span data-tel="gepland">5</span> geplande lanceringen. <a href="METHODE.md">Methode</a></span><span>Grafiek: Andrei Stiru / Scientias</span></div>
+<details class="sc-data"><summary>Bekijk de cijfers</summary><div class="scroll"><table id="tabel"><caption>Lanceringen en satellieten in 2026</caption><thead><tr><th>Groep</th><th class="n">Lanceringen</th><th class="n">Waarvan gepland</th><th class="n">Mislukt</th><th class="n">Satellieten</th></tr></thead><tbody></tbody></table></div></details>
+</div></figure>
+</body>
+</html>
