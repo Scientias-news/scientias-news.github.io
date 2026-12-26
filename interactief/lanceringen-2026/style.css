@@ -1,0 +1,104 @@
+/* Montserrat-subset uit de gedeelde map assets/v2/fonts/ (bevroren). */
+@font-face{font-family:'Montserrat SC';font-weight:400;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-400.woff2) format('woff2')}
+@font-face{font-family:'Montserrat SC';font-weight:500;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-500.woff2) format('woff2')}
+@font-face{font-family:'Montserrat SC';font-weight:600;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-600.woff2) format('woff2')}
+@font-face{font-family:'Montserrat SC';font-weight:700;font-display:swap;src:url(../../assets/v2/fonts/montserrat-sc-700.woff2) format('woff2')}
+
+html,body{margin:0;background:#fff}
+.sc-graphic{
+  color-scheme:light;
+  --green:#2C5941;--ink:#000;--ink2:#3D3D3D;--muted:#6B6B6B;--line:#E5E5E5;
+  --s:#2C5941;--v:#5DB386;--c:#D9822B;--r:#A94A86;--e:#3575C4;--o:#DADADA;
+  font-family:'Montserrat SC',var(--scientias-font);
+  color:var(--ink);-webkit-font-smoothing:antialiased;
+  max-width:760px;margin:0 auto;background:#fff;border:1px solid #000;text-align:left;line-height:normal
+}
+.sc-graphic *{box-sizing:border-box}
+.sc-head{background:#000;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+.sc-logo{color:#fff;font-weight:500;font-size:17px;letter-spacing:.34em;line-height:1;display:inline-flex;align-items:center;white-space:nowrap}
+.sc-logo svg{width:.74em;height:.72em;margin-right:.34em;display:inline-block}
+.sc-kicker{color:#fff;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border-left:3px solid var(--green);padding-left:8px}
+.sc-body{padding:22px 20px 16px}
+.sc-title{font-size:24px;line-height:1.2;font-weight:700;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+.sc-sub{font-size:14.5px;line-height:1.45;color:var(--ink2);margin:0 0 18px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
+.kpi{flex:1 1 150px;border-left:3px solid var(--green);padding:2px 0 2px 10px}
+.kpi b{display:block;font-size:20px;font-weight:700;line-height:1.15}
+.kpi span{font-size:12.5px;color:var(--ink2);line-height:1.35;display:block}
+.knop{font:inherit;font-size:13px;font-weight:600;cursor:pointer;background:#fff;color:#000;border:1px solid #000;border-radius:4px;padding:8px 12px;min-height:40px}
+.knop[aria-pressed="true"]{background:#000;color:#fff}
+.groep{display:inline-flex;border:1px solid #000;border-radius:4px;overflow:hidden;max-width:100%}
+.groep .knop{border:0;border-radius:0}
+.groep .knop+.knop{border-left:1px solid #000}
+.sw{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none}
+.sw.s{background:var(--s)}.sw.v{background:var(--v)}.sw.c{background:var(--c)}.sw.r{background:var(--r)}.sw.e{background:var(--e)}.sw.o{background:var(--o);box-shadow:inset 0 0 0 1px #8A8A8A}
+.sc-chart{position:relative;width:100%}
+.sc-tip{position:absolute;pointer-events:none;visibility:hidden;background:#000;color:#fff;font-size:12.5px;line-height:1.45;padding:9px 11px;border-radius:6px;width:max-content;max-width:min(280px,92%);z-index:5;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.sc-tip b{display:block;font-weight:700;margin-bottom:3px}
+.sc-tip span{display:block}
+.sc-tip .rij{display:flex;align-items:center;gap:6px}
+.sc-tip .rij .sw{width:9px;height:9px}
+.sc-tip .rij i{font-style:normal;margin-left:auto;padding-left:12px;font-variant-numeric:tabular-nums}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sc-notes{margin:14px 0 0;font-size:12px;line-height:1.5;color:var(--muted)}
+.sc-notes p{margin:0 0 4px}
+.sc-foot{border-top:1px solid var(--line);margin-top:12px;padding-top:10px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);font-weight:500}
+.sc-foot b{color:var(--ink);font-weight:600}
+.sc-foot a{color:var(--green)}
+details.sc-data{margin-top:10px;font-size:12.5px}
+details.sc-data summary{cursor:pointer;color:var(--green);font-weight:600}
+details.sc-data .scroll{max-height:340px;overflow:auto}
+details.sc-data table{border-collapse:collapse;margin-top:10px;width:100%;font-size:12px}
+details.sc-data caption{text-align:left;font-weight:600;padding:4px 0}
+details.sc-data th,details.sc-data td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+details.sc-data td.n,details.sc-data th.n{text-align:right;font-variant-numeric:tabular-nums}
+details.sc-data th{font-weight:600;color:var(--ink2)}
+.sc-graphic :focus-visible{outline:2px solid #000;outline-offset:2px}
+@media (max-width:520px){
+  .sc-graphic{border-left:0;border-right:0}
+  .sc-title{font-size:20px}
+  .sc-body{padding:18px 14px 14px}
+  .sc-head{padding:12px 14px}
+  .sc-logo{font-size:15px}
+}
+
+.kpi .kaal{display:inline;font-size:inherit;color:inherit}
+.moment{border:1px solid #000;border-radius:6px;padding:10px 12px 12px;margin:0 0 18px}
+.moment-kop{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:600;color:var(--ink2);margin-bottom:4px}
+.moment-knoppen{display:flex;gap:8px}
+.knop.rond{width:40px;padding:0;border-radius:50%;font-size:17px;line-height:1}
+#moment-tekst{min-height:7.4em}
+#moment-tekst b{display:block;font-size:17px;line-height:1.25;margin:0 0 4px}
+#moment-tekst p{margin:0;font-size:13.5px;line-height:1.45}
+#moment-tekst .wanneer{font-size:12px;color:var(--muted);font-weight:500;margin:0 0 4px}
+.filters{display:flex;flex-direction:column;gap:10px;margin:0 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips .knop{display:inline-flex;align-items:center;gap:7px;border-radius:20px;border-color:#8A8A8A;font-weight:500;padding:6px 12px}
+.chips .knop[aria-pressed="true"]{border-color:#000}
+.chips .knop[aria-pressed="true"] .sw{box-shadow:0 0 0 1.5px #fff}
+.keuze{font-size:13px;font-weight:600}
+.keuze select{font:inherit;font-weight:500;font-size:14px;padding:8px 10px;border:1px solid #6B6B6B;border-radius:4px;background:#fff;max-width:100%;margin-left:4px}
+.uitkomst{font-size:13px;margin:8px 0 10px;min-height:1.4em;color:var(--ink2)}
+.maand{display:grid;grid-template-columns:38px 1fr 30px;align-items:start;border-top:1px solid var(--line);padding:4px 0}
+.maand:last-of-type{border-bottom:1px solid var(--line)}
+.maand h2{font-size:12.5px;font-weight:600;margin:0;line-height:22px}
+.maand .aantal{font-size:12.5px;font-weight:600;line-height:22px;text-align:right;font-variant-numeric:tabular-nums}
+.stippen{display:flex;flex-wrap:wrap}
+.vak{appearance:none;background:none;border:0;margin:0;padding:0;width:19px;height:22px;display:grid;place-items:center;cursor:pointer;touch-action:manipulation}
+.stip{display:block;width:14px;height:14px;border-radius:50%;position:relative;background:var(--k);flex:none}
+.stip.s{--k:var(--s)}.stip.v{--k:var(--v)}.stip.c{--k:var(--c)}.stip.r{--k:var(--r)}.stip.e{--k:var(--e)}.stip.o{--k:#8A8A8A;background:var(--o);box-shadow:inset 0 0 0 1px #8A8A8A}
+.stip.plan{background:#fff;box-shadow:none;border:2px dashed var(--k)}
+.stip.mis::before,.stip.mis::after{content:"";position:absolute;left:50%;top:50%;width:19px;height:2.6px;background:#000;outline:1px solid #fff;transform:translate(-50%,-50%) rotate(45deg)}
+.stip.mis::after{transform:translate(-50%,-50%) rotate(-45deg);outline:0}
+.stip.top{box-shadow:0 0 0 1.5px #fff,0 0 0 3px #000}
+.vak.uit .stip{opacity:.13}
+.vak.gekozen{position:relative}
+.vak.gekozen .stip{transform:scale(1.45);z-index:2;box-shadow:0 0 0 1.5px #fff,0 0 0 3px #000}
+.vak:focus-visible{outline:2px solid #000;outline-offset:-1px;border-radius:4px}
+@media (hover:hover){.vak:hover .stip{transform:scale(1.25)}}
+.uitleg{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12.5px;color:var(--ink2);margin:14px 0 8px}
+.uitleg>span{display:inline-flex;align-items:center;gap:9px}
+.uitleg>span>span{margin-left:-5px}
+.hint{font-size:12px;color:var(--muted);margin:0}
+@media (max-width:520px){.keuze select{display:block;margin:4px 0 0}.maand{grid-template-columns:34px 1fr 26px}.vak{width:22px;height:26px}.maand h2,.maand .aantal{line-height:26px}#moment-tekst{min-height:10.5em}}
+@media (prefers-reduced-motion:no-preference){.stip{transition:opacity .2s,transform .12s}}
