@@ -44,7 +44,7 @@
   };
   const regels = (x) => {
     const r = [dagTekst(x.t), `Raket: ${x.raket} (${x.bedrijf})`, `Vanaf ${PLAATS[x.plaats]}`, `Bestemming: ${BAAN[x.baan]}`];
-    if (x.n > 1) r.push(`Aantal satellieten: ${x.n}`);
+    if (x.n > 1) r.push(`Aantal ${x.lading === 'b' ? 'ruimtetuigen' : 'satellieten'}: ${x.n}`);
     const u = uitkomst(x); if (u) r.push(u);
     return r;
   };
