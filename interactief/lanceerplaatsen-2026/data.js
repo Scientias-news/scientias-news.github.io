@@ -4,7 +4,7 @@
 // plaatsen: naam, streek of land, x en y op de kaart (viewBox 960 x 420, Equal Earth).
 // lanceringen: tijd in UTC, uitkomst, volgnummer van de plaats, raket.
 globalThis.ScientiasLanceerplaatsen2026 = {
-stand: '2026-12-26T12:45Z',
+stand: '2026-12-30T07:00Z',
 plaatsen: [
 ['Vandenberg','Californië, VS',163.3,114.3],
 ['Cape Canaveral en Kennedy','Florida, VS',253.5,134.8],
@@ -163,7 +163,7 @@ lanceringen: [
 ['2026-06-08T10:13Z','ok',1,'Falcon 9'],
 ['2026-06-09T08:23Z','ok',5,'Zhuque-2E'],
 ['2026-06-11T07:30Z','ok',4,'Lange Mars 5'],
-['2026-06-11T08:00Z','ok',13,'Electron'],
+['2026-06-11T08:14Z','ok',13,'Electron'],
 ['2026-06-11T15:05Z','ok',0,'Falcon 9'],
 ['2026-06-12T00:53Z','ok',14,'H3'],
 ['2026-06-12T12:37Z','ok',1,'Falcon 9'],
@@ -333,11 +333,10 @@ lanceringen: [
 ['2026-12-21T21:13Z','ok',17,'Starship'],
 ['2026-12-23T05:16Z','ok',8,'Electron'],
 ['2026-12-24T14:27Z','ok',7,'Lange Mars 2C'],
-['2026-12-26T05:30Z','ok',9,'Sojoez 2.1b'],
+['2026-12-26T03:06Z','ok',9,'Sojoez 2.1b'],
 ['2026-12-26T11:40Z','ok',5,'Lange Mars 4B'],
-['2026-12-26T20:00Z','plan',0,'Falcon 9'],
-['2026-12-27T00:50Z','plan',6,'Jielong-3'],
-['2026-12-27T12:15Z','plan',8,'Electron'],
-['2026-12-28T09:44Z','plan',11,'Vega-C'],
-['2026-12-30T01:20Z','plan',0,'Falcon 9']
+['2026-12-26T22:28Z','ok',0,'Falcon 9'],
+['2026-12-27T00:51Z','ok',6,'Jielong-3'],
+['2026-12-27T13:56Z','ok',8,'Electron'],
+['2026-12-28T09:44Z','ok',11,'Vega-C']
 ]};

@@ -22,7 +22,7 @@
   const stand = new Date(D.stand);
   const dagTekst = (d) => `${lang.format(d)}, ${uur.format(d)} uur`;
   const standKort = new Intl.DateTimeFormat('nl-NL', { timeZone: tz, day: 'numeric', month: 'long' }).format(stand);
-  const cijfers = { totaal: L.length, gepland: tel((x) => x.st === 'plan'), uitgevoerd: tel((x) => x.st !== 'plan'), mislukt: tel((x) => x.st === 'mis'), uren: Math.round(365 * 24 / L.length), stand: standKort, standlang: `${standKort} ${stand.getFullYear()}` };
+  const cijfers = { totaal: L.length, gepland: tel((x) => x.st === 'plan'), gelukt: tel((x) => x.st === 'ok'), mislukt: tel((x) => x.st === 'mis'), uren: Math.round(365 * 24 / L.length), stand: standKort, standlang: `${standKort} ${stand.getFullYear()}` };
   document.querySelectorAll('[data-tel]').forEach((el) => { el.textContent = cijfers[el.dataset.tel]; });
 
   // Stippen per maand

@@ -39,7 +39,7 @@
       raket: `De Falcon 9 vloog ${v('raket', 'Falcon 9').lanceringen} keer, ongeveer elke ${(365 / v('raket', 'Falcon 9').lanceringen).toLocaleString('nl-NL', { maximumFractionDigits: 1 })} dagen.`,
     }[st.deel];
     return {
-      lading: `Er kwamen dit jaar tot nu toe zo'n ${fmt(Math.round(S / 100) * 100)} satellieten en andere ruimtetuigen bij. ${pct(v('lading', 'i').satellieten, S)}% daarvan is voor internet.`,
+      lading: `Er kwamen dit jaar zo'n ${fmt(Math.round(S / 100) * 100)} satellieten en andere ruimtetuigen bij. ${pct(v('lading', 'i').satellieten, S)}% daarvan is voor internet.`,
       wie: `${pct(v('wie', 'SpaceX').satellieten, S)}% van alle satellieten ging mee met een raket van SpaceX.`,
       raket: `De Falcon 9 bracht zo'n ${fmt(Math.round(v('raket', 'Falcon 9').satellieten / 100) * 100)} satellieten omhoog, gemiddeld ${Math.round(v('raket', 'Falcon 9').satellieten / (v('raket', 'Falcon 9').lanceringen - v('raket', 'Falcon 9').plan))} per vlucht.`,
     }[st.deel];
@@ -76,7 +76,7 @@
   const tb = $('tabel').tBodies[0];
   for (const [d, titel] of [['lading', 'Per lading'], ['wie', 'Per land'], ['raket', 'Per raket']]) {
     tb.insertAdjacentHTML('beforeend', `<tr><th colspan="5">${titel}</th></tr>`);
-    [...G[d]].sort((a, b) => (a.laatst ? 1 : 0) - (b.laatst ? 1 : 0) || b.lanceringen - a.lanceringen).forEach((g) => tb.insertAdjacentHTML('beforeend', `<tr><td>${g.naam}</td><td class="n">${g.lanceringen}</td><td class="n">${g.plan}</td><td class="n">${g.mis}</td><td class="n">${fmt(g.satellieten)}</td></tr>`));
+    [...G[d]].sort((a, b) => (a.laatst ? 1 : 0) - (b.laatst ? 1 : 0) || b.lanceringen - a.lanceringen).forEach((g) => tb.insertAdjacentHTML('beforeend', `<tr><td>${g.naam}</td><td class="n">${g.lanceringen}</td><td class="n">${g.mis}</td><td class="n">${fmt(g.satellieten)}</td></tr>`));
   }
   teken();
 })();
