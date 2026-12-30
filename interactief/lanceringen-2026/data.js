@@ -5,7 +5,7 @@
 // raket, bedrijf of organisatie, vertrekplaats, lading (code), bestemming (code), aantal satellieten, omschrijving,
 // en als het nodig is: { kop, uitleg } bij een hoogtepunt en { mis } bij een mislukking.
 globalThis.ScientiasLanceringen2026 = {
-stand: '2026-12-26T12:45Z',
+stand: '2026-12-30T07:00Z',
 lanceringen: [
 ['2026-01-03T02:09Z','ok','s','Falcon 9','SpaceX','Vandenberg','a','p',1,'CSG-3, een Italiaanse radarsatelliet die de aarde in beeld brengt'],
 ['2026-01-04T06:48Z','ok','s','Falcon 9','SpaceX','Cape Canaveral','i','l',29,'Starlink-internetsatellieten'],
@@ -142,7 +142,7 @@ lanceringen: [
 ['2026-06-08T10:13Z','ok','s','Falcon 9','SpaceX','Cape Canaveral','i','l',29,'Starlink-internetsatellieten'],
 ['2026-06-09T08:23Z','ok','c','Zhuque-2E','Chinees bedrijf LandSpace','Jiuquan','i','l',2,'Twee Chinese proefsatellieten die rechtstreeks met telefoons verbinden'],
 ['2026-06-11T07:30Z','ok','c','Lange Mars 5','Chinees staatsbedrijf CASC','Wenchang','g','h',1,'TJSW-25, een Chinese satelliet met een geheim doel'],
-['2026-06-11T08:00Z','ok','v','Electron','Rocket Lab','Wallops','g','l',1,'Geheime testvlucht voor de Amerikaanse defensie'],
+['2026-06-11T08:14Z','ok','v','Electron','Rocket Lab','Wallops','g','l',1,'Geheime testvlucht voor de Amerikaanse defensie'],
 ['2026-06-11T15:05Z','ok','s','Falcon 9','SpaceX','Vandenberg','i','l',24,'Starlink-internetsatellieten'],
 ['2026-06-12T00:53Z','ok','o','H3','Japans bedrijf Mitsubishi','Tanegashima','t','p',9,'Testvlucht van een nieuwe versie van de Japanse H3-raket'],
 ['2026-06-12T12:37Z','ok','s','Falcon 9','SpaceX','Cape Canaveral','i','l',29,'Starlink-internetsatellieten'],
@@ -312,11 +312,10 @@ lanceringen: [
 ['2026-12-21T21:13Z','ok','s','Starship','SpaceX','Starbase','i','l',24,'Starlink-internetsatellieten van de nieuwe, grotere generatie, met Starship'],
 ['2026-12-23T05:16Z','ok','v','Electron','Rocket Lab','Mahia','d','l',1,'LOXSAT 1, een proef om ijskoude brandstof in de ruimte te bewaren en over te pompen'],
 ['2026-12-24T14:27Z','ok','c','Lange Mars 2C','Chinees staatsbedrijf CASC','Xichang','g','l',3,'Chinese Yaogan-satellieten, vermoedelijk voor spionage'],
-['2026-12-26T05:30Z','ok','r','Sojoez 2.1b','Russisch leger','Plesetsk','g','x',1,'Geheime lading voor het Russische leger, vermoedelijk een satelliet die raketten opspoort'],
+['2026-12-26T03:06Z','ok','r','Sojoez 2.1b','Russisch leger','Plesetsk','g','x',1,'Geheime lading voor het Russische leger, vermoedelijk een satelliet die raketten opspoort'],
 ['2026-12-26T11:40Z','ok','c','Lange Mars 4B','Chinees staatsbedrijf CASC','Jiuquan','g','l',6,'Chinese Yaogan-satellieten, vermoedelijk voor spionage'],
-['2026-12-26T20:00Z','plan','s','Falcon 9','SpaceX','Vandenberg','i','l',null,'Starlink-internetsatellieten'],
-['2026-12-27T00:50Z','plan','c','Jielong-3','Chinees bedrijf China Rocket','Haiyang','c','l',null,'Communicatiesatellieten voor het Chinese automerk Geely'],
-['2026-12-27T12:15Z','plan','v','Electron','Rocket Lab','Mahia','a','l',null,'Vermoedelijk een BlackSky-satelliet, die scherpe foto\'s van de aarde maakt'],
-['2026-12-28T09:44Z','plan','e','Vega-C','Italiaans bedrijf Avio','Kourou','a','l',null,'Zes Italiaanse IRIDE-radarsatellieten, die de aarde in beeld brengen'],
-['2026-12-30T01:20Z','plan','s','Falcon 9','SpaceX','Vandenberg','g','l',null,'Geheime communicatiesatellieten voor de Amerikaanse ruimtemacht (USSF-494)']
+['2026-12-26T22:28Z','ok','s','Falcon 9','SpaceX','Vandenberg','i','l',27,'Starlink-internetsatellieten'],
+['2026-12-27T00:51Z','ok','c','Jielong-3','Chinees bedrijf China Rocket','Haiyang','c','l',12,'Twaalf communicatiesatellieten voor het Chinese automerk Geely'],
+['2026-12-27T13:56Z','ok','v','Electron','Rocket Lab','Mahia','a','l',1,'Een BlackSky-satelliet, die scherpe foto\'s van de aarde maakt'],
+['2026-12-28T09:44Z','ok','e','Vega-C','Italiaans bedrijf Avio','Kourou','a','l',6,'Zes Italiaanse IRIDE-radarsatellieten, die de aarde in beeld brengen']
 ]};

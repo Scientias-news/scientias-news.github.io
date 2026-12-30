@@ -3,7 +3,7 @@
 // lancering naar 2027 schuift. Pas daarna 'stand' aan. Alle aantallen op de pagina volgen vanzelf.
 // Volgorde: datum in UTC, uitkomst, land of groep, raketfamilie, lading (code), aantal satellieten.
 globalThis.ScientiasWieWat2026 = {
-stand: '2026-12-26T12:45Z',
+stand: '2026-12-30T07:00Z',
 // Lanceringen in 2025 per land of groep, volgens GCAT.
 vorigJaar: {"SpaceX":170,"China":93,"Overige VS":28,"Rusland":17,"Europa":8,"India":5,"Japan":4,"Zuid-Korea":2},
 lanceringen: [
@@ -314,9 +314,8 @@ lanceringen: [
 ['12-24','ok','China','Lange Mars','g',3],
 ['12-26','ok','Rusland','Sojoez','g',1],
 ['12-26','ok','China','Lange Mars','g',6],
-['12-26','plan','SpaceX','Falcon 9','i',null],
-['12-27','plan','China','Jielong-3','c',null],
-['12-27','plan','Overige VS','Electron','a',null],
-['12-28','plan','Europa','Vega-C','a',null],
-['12-30','plan','SpaceX','Falcon 9','g',null]
+['12-26','ok','SpaceX','Falcon 9','i',27],
+['12-27','ok','China','Jielong-3','c',12],
+['12-27','ok','Overige VS','Electron','a',1],
+['12-28','ok','Europa','Vega-C','a',6]
 ]};

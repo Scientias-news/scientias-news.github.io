@@ -63,7 +63,7 @@
     const x = van(j);
     if (!x) { tip.style.visibility = 'hidden'; return; }
     const delen = G.map(([k, v], i) => [k, v, x.n[i]]).filter((d) => d[2]).sort((a, b) => b[2] - a[2]);
-    tip.innerHTML = `<b>${j}: ${x.totaal} lanceringen</b>${delen.map(([k, v, n]) => `<span class="rij"><i class="sw ${k}" style="margin:0;padding:0"></i>${v}<i>${n}</i></span>`).join('')}<span>Mislukt: ${x.mis}${j === NU ? ` (gepland: ${planN})` : ''}</span>`;
+    tip.innerHTML = `<b>${j}: ${x.totaal} lanceringen</b>${delen.map(([k, v, n]) => `<span class="rij"><i class="sw ${k}" style="margin:0;padding:0"></i>${v}<i>${n}</i></span>`).join('')}<span>Mislukt: ${x.mis}${j === NU && planN ? ` (gepland: ${planN})` : ''}</span>`;
     const w = tip.offsetWidth, cx = X(j) + bw / 2;
     tip.style.left = `${cx > holder.clientWidth / 2 ? Math.max(0, cx - w - bw) : Math.min(holder.clientWidth - w, cx + bw)}px`;
     tip.style.top = '30px'; tip.style.visibility = 'visible';
@@ -86,7 +86,7 @@
   $('recent').addEventListener('click', () => zet(2015));
 
   $('tabel').tHead.innerHTML = `<tr><th>Jaar</th><th class="n">Totaal</th>${G.map(([, v]) => `<th class="n">${v}</th>`).join('')}<th class="n">Mislukt</th></tr>`;
-  $('tabel').tBodies[0].innerHTML = [...J].reverse().map((x) => `<tr><td>${x.jaar}${x.jaar === NU ? ' (met gepland)' : ''}</td><td class="n">${x.totaal}</td>${x.n.map((v) => `<td class="n">${v}</td>`).join('')}<td class="n">${x.mis}</td></tr>`).join('');
+  $('tabel').tBodies[0].innerHTML = [...J].reverse().map((x) => `<tr><td>${x.jaar}${x.jaar === NU && planN ? ' (met gepland)' : ''}</td><td class="n">${x.totaal}</td>${x.n.map((v) => `<td class="n">${v}</td>`).join('')}<td class="n">${x.mis}</td></tr>`).join('');
   teken();
   if ('ResizeObserver' in window) new ResizeObserver(() => { if (Math.abs(holder.clientWidth - breed) > 2) { teken(); kies(0); } }).observe(holder);
 })();

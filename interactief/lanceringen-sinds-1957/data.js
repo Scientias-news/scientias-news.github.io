@@ -2,8 +2,8 @@
 // Volgorde per jaar: SpaceX, overige VS, China, Rusland en Sovjet-Unie, Europa, andere landen, waarvan mislukt.
 // Bijwerken: verplaats lanceringen van 'gepland' naar het jaar 2026 en pas 'stand' aan.
 globalThis.ScientiasLanceringenSinds1957 = {
-stand: '2026-12-26T12:45Z',
-gepland: [2,1,1,0,1,0],
+stand: '2026-12-30T07:00Z',
+gepland: [0,0,0,0,0,0],
 jaren: {
 1957: [0,1,0,2,0,0,1],
 1958: [0,23,0,5,0,0,20],
@@ -74,5 +74,5 @@ jaren: {
 2023: [98,18,67,19,3,18,12],
 2024: [138,20,68,17,3,17,6],
 2025: [170,28,93,17,8,14,11],
-2026: [140,33,98,19,8,9,8]
+2026: [141,34,99,19,9,9,8]
 }};
